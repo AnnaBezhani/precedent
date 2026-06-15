@@ -1,0 +1,71 @@
+:root {
+   --color-bg: #f6f1e7;
+  --color-ink: #1f1b16;
+  --color-accent: #d9481c;
+  --font-body: Georgia, serif;
+  --size-h1: 56px;
+  /*your existing tokens stay here...*/
+  --size-h2: 32px;
+  --space-section: 64px;
+}
+
+header, main, footer {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+body.theme-dark {
+--color-bg: #1f1b16;
+--color-ink: #f6f1e7;
+--color-accent: #f06d06;
+}
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1 { font-size: var(--size-h1); }
+a  { color: var(--color-accent); }
+
+nav ul {
+  display: flex;
+  gap:24px;
+  list-style: none;
+  padding: 0;
+}
+
+h2 {
+  font-size: var(--size-h2);
+}
+
+img {
+  max-width:100%;
+  height: auto;
+}
+
+section{
+  margin-bottom: var(--space-section);
+}
+
+.loop {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+}
+
+.loop article {
+  border: 1px solid var(--color-ink);
+  padding: 20px;
+}
+
+@media (max-width:600px) {
+  .loop {
+    grid-template-columns: 1fr;
+  }
+  :root {
+    --size-h1:40px;
+  }
+}
